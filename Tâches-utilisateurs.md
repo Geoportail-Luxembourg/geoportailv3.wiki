@@ -89,13 +89,15 @@ Sur la carte qui va s'afficher, vous verrez un tracé en jaune représentant le 
  * des informations sur l'élément apparaissent dont un profil altimétrique.
 
 
-## Tâche 2 - Couches d'un autre thème
+## Tâche 9 - Couches d'un autre thème
 
 ### Consigne
 
  * Ajouter des couches issues du thème environnement (Zones de protection par exemple)
 
 ### Scenario
- * L'utilisateur est dans un thème
- * Il change de thème (en conservant ses settings actuels)
- * Il peut alors rajouter des couches du thème en question
+ * Il change de thème
+ * Il parcourt l'arbre de couches pour trouver des couches sur les zones de protection
+ * Il ajoute les couches à sa sélection actuelle
+
+# Tâches MyMaps
