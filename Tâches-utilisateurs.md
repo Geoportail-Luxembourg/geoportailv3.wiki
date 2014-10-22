@@ -100,4 +100,19 @@ Sur la carte qui va s'afficher, vous verrez un tracé en jaune représentant le 
  * Il parcourt l'arbre de couches pour trouver des couches sur les zones de protection
  * Il ajoute les couches à sa sélection actuelle
 
+## Tâche 10 - Progammer une sortie VTT
+
+### Consigne
+
+ * Cherche un circuit VTT de moins de 15km à proximité de Grevenmacher (Sud Est) et la récupérer pour pouvoir l'utiliser sur le terrain via son GPS.
+
+### Scenario
+
+ * L'uilisateur recentre la carte sur Grevenmacher manuellement.
+ * Sélectionne le thème tourisme
+ * Ajoute la couche VTT en cherchant dans l'arbre du catalogue
+ * Clique sur les tracés rouges pour afficher des informations
+ * Lorsque un tracé est trouvé avec une distance inférieure à 15km
+ * exporte le tracé en GPX.
+
 # Tâches MyMaps
