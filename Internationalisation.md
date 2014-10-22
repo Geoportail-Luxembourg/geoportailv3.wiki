@@ -27,6 +27,8 @@ Pour l'extraction des messages depuis le code "client", et la création du fichi
 
 Il faut noter ici que les traductions "client" et "serveur" du projet seront dans des fichiers pot/po différents. Ceci est lié au fait que des outils différents sont utilisés pour extraire les messages. Par ailleurs, il n'est pas souhaitable d'envoyer toutes les traductions ("client" + "serveur") au navigateur. Avec des fichiers po spécifiques pour les messages "client" on sait où sont les traductions à envoyer au navigateur. Nous pensons que ceci ne complique pas la tâche du traducteur, il aura deux fichiers (par langue) à éditer mais ceux-ci auront exactement la même structure. Et avec un système comme Transifex les choses seront encore plus transparentes pour le traducteur.
 
+Les messages (clés) de traduction relatifs aux thèmes, groupes et couches seront dans la base de donnée plutôt que dans le code. Il faut aussi pouvoir extraire ces messages. Pour ceci un extracteur Lingua custom sera développé et utilisé. Cet extracteur Lingua fera des requêtes à la base de donnée pour en extraire les messages.
+
 ### Chargements des traductions à la demande
 
  Pour ne pas charger les traductions de toutes les langues dans le navigateur, les traductions seront chargées à la demande, quand la langue change. Quand la langue change le code JS (angular-gettext) fera une requête Ajax pour récupérer un doc JSON des traductions dans la nouvelle langue.
