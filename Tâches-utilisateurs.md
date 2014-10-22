@@ -2,14 +2,7 @@ Cette page décrit un certain nombre de cas d'utilisations de l'application sous
 Consigne : c'est la consigne à donner à l'utilisateur pour réaliser la tâche dans le cadre de tests utilisateurs.
 Scénario : il s'agit d'un des scénarios possible décrivant la suite des actions de l'utilisateur pour réaliser la tâche. Ce n'est qu'une des possibilités.
 
-## Tâche xx - Modèle de tâche
-
-### Consigne
-blabla
-
-### Scenario
-* blabla
-* blabla
+# Tâches générales
 
 ## Tâche 1 - Trouver une adresse
 
