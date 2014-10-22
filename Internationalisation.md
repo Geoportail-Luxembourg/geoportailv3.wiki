@@ -31,12 +31,16 @@ Les messages (clés) de traduction relatifs aux thèmes, groupes et couches sero
 
 ### Chargements des traductions à la demande
 
- Pour ne pas charger les traductions de toutes les langues dans le navigateur, les traductions seront chargées à la demande, quand la langue change. Quand la langue change le code JS (angular-gettext) fera une requête Ajax pour récupérer un doc JSON des traductions dans la nouvelle langue.
+Pour ne pas charger les traductions de toutes les langues dans le navigateur, les traductions seront chargées à la demande, quand la langue change. Quand la langue change le code JS (angular-gettext) fera une requête Ajax pour récupérer un doc JSON des traductions dans la nouvelle langue.
 
 ### Traduction pour les "libs"
 
 Note sur les traductions des "libs". Nous n'avons parlé que des traductions "projet" jusqu'ici. Les traductions des "libs" (ngeo et c2cgeoportal) seront complètement gérées dans les libs elles mêmes, et ne concerneront pas du tout les traducteurs "projet". En tout cas, les mêmes systèmes et principes seront utilisés pour les traductions des "libs".
 
-Note d'implémentation : le doc JSON pour une langue devra contenir les traductions "projet" et les traductions "lib" (ngeo). Pour ceci l'outil de compilation po -> json devra faire un merge des po "lib" et "projet". Ceci veut aussi dire que des conflits entre les traductions "lib" et "projet" sont possibles. Plusieurs stratégies sont alors une possible. En donnant la priorité aux traductions "projet" on autorise la surcharge des traductions "lib" par le traducteur "projet".
-
 Note supplémentaire concernant ngeo : la version standalone de ngeo (`ngeo.js`) doit contenir `angular-gettext.min.js` ainsi que toutes les traductions dans toutes les langues supportées par ngeo. On utilisera donc le format "javascript" du compilateur d'`angular-gettext-tools` plutôt que le format "json" dans ce cas là. Dans le futur on pourra éventuellement permettre de créer des builds `ngeo.js` qu'avec un sous-ensemble des langues supportées.
+
+### Compilation du catalogue
+
+Les fichiers po sont compilés. Ils seront compilés en fichiers mo dans le cas de Lingua. Ils seront compilés en fichiers json dans le cas d'`angular-gettext`.
+
+Les fichiers json devront contenir les traductions "projet" et les traductions "lib" (ngeo). Pour ceci l'outil de compilation po -> json devra faire un merge des po "lib" et "projet". Ceci veut aussi dire que des conflits entre les traductions "lib" et "projet" sont possibles. Plusieurs stratégies sont alors une possible. En donnant la priorité aux traductions "projet" on autorise la surcharge des traductions "lib" par le traducteur "projet".
