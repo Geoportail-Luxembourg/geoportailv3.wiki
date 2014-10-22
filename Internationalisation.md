@@ -1,4 +1,4 @@
-# Internationalisation et traductions de l'interface utilisateur
+# Internationalisation de l'interface utilisateur
 
 Ce document décrit un système d'internationalisation/traduction pour les projets c2cgeoportal/ngeo.
 
