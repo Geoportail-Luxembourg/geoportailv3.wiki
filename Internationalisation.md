@@ -11,7 +11,7 @@ Auteurs : @asaunier et @elemoine.
 * Les messages à traduire sont extraits automatiquement depuis le code source. Ceci permet aux développeurs de ne pas se soucier des traductions, et, globalement pour le projet, de ne pas oublier des traductions.
 * Pouvoir changer la langue de l'interface utilisateur sans recharger la page.
 
-## Solution technique
+## Solution technique générale
 
 Utilisation d'un système de type "gettext" aussi bien pour les messages "serveur" que pour les messages "client".
 
