@@ -1,5 +1,5 @@
 Modèle de la base de données prévus: 
-https://raw.githubusercontent.com/camptocamp/c2cgeoportal/GeoMapFish2/doc/developer/database.png
+![Database](https://raw.githubusercontent.com/camptocamp/c2cgeoportal/GeoMapFish2/doc/developer/database.png)
 
 C'est une évolution du modèle de GeoMapFish V1 qui doit convenir à GeoMapFish V1, GeoMapFish V1 et au Luxambourg.
 
