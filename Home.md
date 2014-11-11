@@ -1,1 +1,1 @@
-Welcome to the geoportail_v3 wiki!
+Welcome to the Geoportail v3 wiki!
