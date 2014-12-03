@@ -19,6 +19,9 @@ Pour une compatibilité avec c2cgeoportal il doit respecter l'interface suivant:
     }, ...
 }
 ```
-Bref retourner une feature collection en geojson et supporter le JSONP sur le paramètre `callback`
+Bref retourner une feature collection en geojson et supporter le JSONP sur le paramètre `callback`.
+
+La requête est dans le paramètre `query`.
+
 
 Une évolution possible serai d'avoir une liste d'actions (ajout de layer, changement de thème, affichage de géométrie, ...) et ceci dans l'idée d'avoir vraiment une recherche unifiée qui permette de tout rechercher.
