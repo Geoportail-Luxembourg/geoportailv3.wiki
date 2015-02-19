@@ -1,6 +1,6 @@
 [The documentation](http://mapfish.github.io/mapfish-print-doc/)
 
-[Get the jar](https://oss.sonatype.org/content/repositories/snapshots//org/mapfish/print/print-lib/3.2-SNAPSHOT/print-lib-3.2-SNAPSHOT.jar)
+[Get the jar](https://oss.sonatype.org/content/repositories/snapshots//org/mapfish/print/print-lib/3.3-SNAPSHOT/print-lib-3.3-SNAPSHOT.jar)
 
 [Get Jasper Studio](http://community.jaspersoft.com/project/jaspersoft-studio)
 
