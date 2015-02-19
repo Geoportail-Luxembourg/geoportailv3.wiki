@@ -14,4 +14,4 @@ Tree important parts in the `config.yaml`:
 - The reportTemplate: the report used with Jasper Report to do the final print.
 
 Run it standalone:
-`java -jar print-lib-3.2-SNAPSHOT.jar -verbose 2 -config config.yaml -spec requestData.json -output output.pdf`
+`java -jar print-lib-3.3-SNAPSHOT.jar -verbose 2 -config config.yaml -spec requestData.json -output output.pdf`
