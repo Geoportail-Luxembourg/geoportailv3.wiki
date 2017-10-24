@@ -7,6 +7,6 @@ Before assigning a story to the developers team, the story definition should be 
 1. All relevant documentation is provided (third party APIs, etc.)
 1. No implementation details are present in the story (but implementation hints/suggestions from backlog grooming might be present).
 1. The story has an estimation (team) and, optionally, a business value (product owner).
-1. Pertinent [business rules](https://github.com/camptocamp/schweizmobil/wiki/Business-rules) are all documented in the wiki and linked in the story.
+1. Pertinent business rules are all documented in the wiki and linked in the story.
 1. Specific deadlines and hosting requirements are specified (deployment deadline, version dependencies, etc.).
     1. Contains also the impact on public APIs
