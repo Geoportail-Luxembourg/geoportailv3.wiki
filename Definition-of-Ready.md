@@ -1,7 +1,5 @@
 Before assigning a story to the developers team, the story definition should be ready. This ensure fast implementation and good delivered quality.
 
-The definition of ready is following:
-
 1. The story contains a high level description in the form: As a X, I want Y, so that Z. This part should clearly describe the motivation for the feature and gives context.
      1. One or multiple demo scenario to demonstrate and test all features in the story are either available in the story if the user story is not covering enough the demo scenario.
 1. If screens are created or modified, mockups or graphical designs have to be provided.
