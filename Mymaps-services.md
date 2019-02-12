@@ -83,13 +83,28 @@ Make two requests:
 
 **/mymaps/create**
 
+POST params:
+* title: my_title
+* description: 
+* category_id: 992
+* public: false
+
 ```
 {"uuid": "db6da8e7a6a346ec9e3112ab9c9626ef", "success": true}
 ```
 
 **/mymaps/update**
 
-(same as create here...)
+POST params:
+* bgLayer: topo_bw_jpeg
+* bgOpacity: 1
+* layers: 
+* layers_opacity: 
+* layers_visibility: 
+* layers_indices: 
+* theme: main
+
+(same reponse as create)
 
 ```
 {"uuid": "db6da8e7a6a346ec9e3112ab9c9626ef", "success": true}
