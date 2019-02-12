@@ -4,6 +4,7 @@ Information on mymaps services, in view to develop mymaps offline's services.
 
  - Filters make new `/mymaps/maps` requests to server side with additional parameters `&category=` or `&owner=`.
  - Search and cancel make no new request.
+ - Delete: look below in this page.
 
 **/mymaps/get_users_categories**
 ```
